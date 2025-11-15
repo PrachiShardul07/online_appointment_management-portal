@@ -141,15 +141,13 @@ Bar chart analytics
 
 ⏱️ Time Spent
 
-Approx: 10–12 hours
+Approx: 6–7 hours
 
-UI and styling – 3 hours
+UI and styling – 2 hours
 
 Backend API development – 3 hours
 
-Admin panel + authentication – 3 hours
-
-Email functionality + debugging – 1–2 hours
+Admin panel + authentication – 2 hours
 
 🚀 Future Improvements
 
